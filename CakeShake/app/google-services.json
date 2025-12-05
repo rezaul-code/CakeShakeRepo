@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "524352703878",
+    "project_id": "cakeshake-779a4",
+    "storage_bucket": "cakeshake-779a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:524352703878:android:1dc4d6220a3e6b07fef007",
+        "android_client_info": {
+          "package_name": "com.myapp.cakeshake"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMXHJnBBNxPvx1DCVkhL9nCguq0goSe78"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

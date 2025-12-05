@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#E3F2FD"
+    tools:context=".activities.ShopOwnerActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SHOP OWNER PANEL"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Manage Your Menu &amp; Orders"
+        android:layout_marginTop="8dp"/>
+
+    <!-- NEW BUTTON TO ADD FOOD -->
+    <Button
+        android:id="@+id/btnAddFood"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="+ ADD NEW FOOD ITEM"
+        android:backgroundTint="@color/coral_pink"
+        android:textStyle="bold"
+        android:layout_margin="16dp"/>
+
+    <Button
+        android:id="@+id/btnLogoutOwner"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LOGOUT"
+        android:layout_marginTop="24dp"/>
+
+</LinearLayout>
